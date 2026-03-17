@@ -163,5 +163,5 @@
 
 - Platforms like **GitHub** are used to host remote repositories and enable team collaboration.	
 ## References:
-- Youtube video:https://youtu.be/wNrbaAGE2PY?si=dVbHCEgSiVSbECNt
+- Youtube Video:https://youtu.be/wNrbaAGE2PY?si=dVbHCEgSiVSbECNt
 - Official git document:https://git-scm.com/docs
